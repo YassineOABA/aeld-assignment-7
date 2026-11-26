@@ -7,6 +7,7 @@
 
 LDDINC=$(M)/../include
 EXTRA_CFLAGS += -I$(LDDINC)
+ccflags-y += -I$(LDDINC)
 
 ifeq ($(KERNELRELEASE),)
 
