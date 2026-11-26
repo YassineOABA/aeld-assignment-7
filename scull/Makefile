@@ -9,8 +9,8 @@ else
   DEBFLAGS = -O2
 endif
 
-LDDINC=$(PWD)/../include
-
+LDDINC=$(M)/../include
+ccflags-y += -I$(LDDINC)
 EXTRA_CFLAGS += $(DEBFLAGS)
 EXTRA_CFLAGS += -I$(LDDINC)
 
